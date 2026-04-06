@@ -1,0 +1,35 @@
+{
+  "name": "html-snippets",
+  "displayName": "HTML & PHP Snippets",
+  "description": "Complete HTML and PHP code snippets for faster development",
+  "publisher": "phppoint",
+  "author": {
+    "name": "Sanjay Saini",
+    "email": "mail.phppoint@gmail.com",
+    "url": "https://phppoint.in"
+  },
+  "repository": {
+    "git":"https://github.com/php-point/html-and-php-snippets.git"
+  },
+  "icon": "logo.png",
+  "version": "1.0.0",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Snippets",
+    "Programming Languages"
+  ],
+  "contributes": {
+    "snippets": [
+      {
+        "language": "html",
+        "path": "./snippets/html.code-snippets"
+      },
+      {
+        "language": "php",
+        "path": "./snippets/php.code-snippets"
+      }
+    ]
+  }
+}

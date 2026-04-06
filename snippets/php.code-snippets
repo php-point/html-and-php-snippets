@@ -1,0 +1,343 @@
+{
+  "PHP Opening Tag": {
+    "prefix": "php",
+    "body": "<?php\n    ${1:$TM_SELECTED_TEXT}\n?>",
+    "description": "PHP opening and closing tags"
+  },
+  
+  "PHP Echo": {
+    "prefix": "echo",
+    "body": "echo \"${1:Hello World}\";",
+    "description": "PHP echo statement"
+  },
+  
+  "PHP Echo with Variable": {
+    "prefix": "echov",
+    "body": "echo \"${1:Text} $${2:variable}\";",
+    "description": "Echo with variable"
+  },
+  
+  "Variable": {
+    "prefix": "var",
+    "body": "$${1:variableName} = ${2:value};",
+    "description": "PHP variable"
+  },
+  
+  "If Statement": {
+    "prefix": "if",
+    "body": [
+      "if (${1:condition}) {",
+      "    ${2:// code here}",
+      "}"
+    ],
+    "description": "If statement"
+  },
+  
+  "If Else Statement": {
+    "prefix": "ife",
+    "body": [
+      "if (${1:condition}) {",
+      "    ${2:// code here}",
+      "} else {",
+      "    ${3:// code here}",
+      "}"
+    ],
+    "description": "If else statement"
+  },
+  
+  "Foreach Loop": {
+    "prefix": "foreach",
+    "body": [
+      "foreach ($${1:array} as $${2:key} => $${3:value}) {",
+      "    ${4:// code here}",
+      "}"
+    ],
+    "description": "Foreach loop"
+  },
+  
+  "For Loop": {
+    "prefix": "for",
+    "body": [
+      "for ($${1:i} = 0; $${1:i} < ${2:count}; $${1:i}++) {",
+      "    ${3:// code here}",
+      "}"
+    ],
+    "description": "For loop"
+  },
+  
+  "While Loop": {
+    "prefix": "while",
+    "body": [
+      "while (${1:condition}) {",
+      "    ${2:// code here}",
+      "}"
+    ],
+    "description": "While loop"
+  },
+  
+  "Function": {
+    "prefix": "func",
+    "body": [
+      "function ${1:functionName}(${2:$$params}) {",
+      "    ${3:// code here}",
+      "    return ${4:value};",
+      "}"
+    ],
+    "description": "PHP function"
+  },
+  
+  "Function with Return": {
+    "prefix": "funcr",
+    "body": [
+      "function ${1:functionName}(${2:$$params}) {",
+      "    ${3:// code here}",
+      "    return ${4:value};",
+      "}"
+    ],
+    "description": "Function with return statement"
+  },
+  
+  "Class": {
+    "prefix": "class",
+    "body": [
+      "class ${1:ClassName} {",
+      "    ${2:// properties}",
+      "    ",
+      "    public function __construct(${3:$$params}) {",
+      "        ${4:// constructor code}",
+      "    }",
+      "    ",
+      "    ${5:// methods}",
+      "}"
+    ],
+    "description": "PHP class"
+  },
+  
+  "Array": {
+    "prefix": "arr",
+    "body": "$${1:arrayName} = array(${2:value1}, ${3:value2});",
+    "description": "PHP array"
+  },
+  
+  "Associative Array": {
+    "prefix": "arrassoc",
+    "body": "$${1:arrayName} = array(\n    '${2:key1}' => ${3:value1},\n    '${4:key2}' => ${5:value2}\n);",
+    "description": "Associative array"
+  },
+  
+  "Include File": {
+    "prefix": "include",
+    "body": "include '${1:file.php}';",
+    "description": "Include file"
+  },
+  
+  "Require File": {
+    "prefix": "require",
+    "body": "require '${1:file.php}';",
+    "description": "Require file"
+  },
+  
+  "Include Once": {
+    "prefix": "includeonce",
+    "body": "include_once '${1:file.php}';",
+    "description": "Include once"
+  },
+  
+  "Require Once": {
+    "prefix": "requireonce",
+    "body": "require_once '${1:file.php}';",
+    "description": "Require once"
+  },
+  
+  "Session Start": {
+    "prefix": "session",
+    "body": "session_start();",
+    "description": "Start PHP session"
+  },
+  
+  "Set Session Variable": {
+    "prefix": "sessionset",
+    "body": "$_SESSION['${1:key}'] = ${2:value};",
+    "description": "Set session variable"
+  },
+  
+  "Get Session Variable": {
+    "prefix": "sessionget",
+    "body": "$${1:variable} = $_SESSION['${2:key}'];",
+    "description": "Get session variable"
+  },
+  
+  "Cookie Set": {
+    "prefix": "cookieset",
+    "body": "setcookie('${1:name}', ${2:value}, time() + ${3:86400});",
+    "description": "Set cookie"
+  },
+  
+  "Cookie Get": {
+    "prefix": "cookieget",
+    "body": "$${1:variable} = $_COOKIE['${2:name}'];",
+    "description": "Get cookie"
+  },
+  
+  "Database Connection (MySQLi)": {
+    "prefix": "dbconnect",
+    "body": [
+      "$${1:conn} = new mysqli('${2:localhost}', '${3:username}', '${4:password}', '${5:database}');",
+      "",
+      "if ($${1:conn}->connect_error) {",
+      "    die(\"Connection failed: \" . $${1:conn}->connect_error);",
+      "}",
+      "echo \"Connected successfully\";"
+    ],
+    "description": "MySQLi database connection"
+  },
+  
+  "PDO Connection": {
+    "prefix": "pdo",
+    "body": [
+      "try {",
+      "    $$pdo = new PDO(\"mysql:host=${1:localhost};dbname=${2:database}\", \"${3:username}\", \"${4:password}\");",
+      "    $$pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);",
+      "    echo \"Connected successfully\";",
+      "} catch(PDOException $$e) {",
+      "    echo \"Connection failed: \" . $$e->getMessage();",
+      "}"
+    ],
+    "description": "PDO database connection"
+  },
+  
+  "Query (MySQLi)": {
+    "prefix": "query",
+    "body": "$${1:result} = $${2:conn}->query(\"${3:SELECT * FROM table}\");",
+    "description": "MySQLi query"
+  },
+  
+  "Fetch Assocc": {
+    "prefix": "fetch",
+    "body": [
+      "while($$row = $${1:result}->fetch_assoc()) {",
+      "    ${2:// code here}",
+      "}"
+    ],
+    "description": "Fetch associative array"
+  },
+  
+  "Try Catch": {
+    "prefix": "trycatch",
+    "body": [
+      "try {",
+      "    ${1:// code that might throw exception}",
+      "} catch(Exception $$e) {",
+      "    echo 'Error: ' . $$e->getMessage();",
+      "}"
+    ],
+    "description": "Try catch block"
+  },
+  
+  "Switch Statement": {
+    "prefix": "switch",
+    "body": [
+      "switch (${1:$$variable}) {",
+      "    case '${2:value1}':",
+      "        ${3:// code here}",
+      "        break;",
+      "    case '${4:value2}':",
+      "        ${5:// code here}",
+      "        break;",
+      "    default:",
+      "        ${6:// default code}",
+      "}"
+    ],
+    "description": "Switch statement"
+  },
+  
+  "Sanitize Input": {
+    "prefix": "sanitize",
+    "body": "htmlspecialchars(${1:$$variable}, ENT_QUOTES, 'UTF-8')",
+    "description": "Sanitize input with htmlspecialchars"
+  },
+  
+  "Check if POST": {
+    "prefix": "ifpost",
+    "body": [
+      "if ($_SERVER['REQUEST_METHOD'] == 'POST') {",
+      "    ${1:// handle POST request}",
+      "}"
+    ],
+    "description": "Check if request is POST"
+  },
+  
+  "Get POST Data": {
+    "prefix": "post",
+    "body": "$${1:variable} = $_POST['${2:key}'];",
+    "description": "Get POST data"
+  },
+  
+  "Get GET Data": {
+    "prefix": "get",
+    "body": "$${1:variable} = $_GET['${2:key}'];",
+    "description": "Get GET data"
+  },
+  
+  "JSON Encode": {
+    "prefix": "jsonenc",
+    "body": "json_encode(${1:$$array})",
+    "description": "Encode to JSON"
+  },
+  
+  "JSON Decode": {
+    "prefix": "jsondec",
+    "body": "json_decode(${1:$$json}, true)",
+    "description": "Decode from JSON"
+  },
+  
+  "File Upload": {
+    "prefix": "upload",
+    "body": [
+      "if(isset($_FILES['${1:file}'])) {",
+      "    $$target_dir = \"${2:uploads}/\";",
+      "    $$target_file = $$target_dir . basename($_FILES[\"${1:file}\"][\"name\"]);",
+      "    if(move_uploaded_file($_FILES[\"${1:file}\"][\"tmp_name\"], $$target_file)) {",
+      "        echo \"File uploaded successfully\";",
+      "    }",
+      "}"
+    ],
+    "description": "File upload handling"
+  },
+  
+  "Send Email": {
+    "prefix": "mail",
+    "body": [
+      "$$to = \"${1:email@example.com}\";",
+      "$$subject = \"${2:Subject}\";",
+      "$$message = \"${3:Message}\";",
+      "$$headers = \"From: ${4:sender@example.com}\";",
+      "mail($$to, $$subject, $$message, $$headers);"
+    ],
+    "description": "Send email with mail() function"
+  },
+  
+  "PHP Comment": {
+    "prefix": "comment",
+    "body": "// ${1:comment}",
+    "description": "Single line comment"
+  },
+  
+  "PHP Multi-line Comment": {
+    "prefix": "commentm",
+    "body": "/*\n    ${1:comment}\n*/",
+    "description": "Multi-line comment"
+  },
+  
+  "Var Dump": {
+    "prefix": "dump",
+    "body": "var_dump(${1:$$variable});",
+    "description": "Var dump for debugging"
+  },
+  
+  "Print_r": {
+    "prefix": "printr",
+    "body": "print_r(${1:$$variable});",
+    "description": "Print array/object"
+  }
+}
