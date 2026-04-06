@@ -25,3 +25,10 @@ This extension is licensed under the MIT License. See the [LICENSE](LICENSE) fil
 ### Contact
 If you have any questions, suggestions, or feedback about the extension, please feel free to contact
 us at [phppoint](https://phppoint.in/contact-us) or through the GitHub repository. We appreciate your input and look forward to hearing from you!
+
+## Release Notes
+### 1.0.1
+- Updated the extension name to "phppoint-html-snippets" for better identification.
+- Improved the description of the PHP opening tag snippet for clarity.
+### 1.0.0
+- Initial release of the HTML & PHP Snippets extension for Visual Studio Code.

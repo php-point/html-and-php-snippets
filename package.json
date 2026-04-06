@@ -1,5 +1,5 @@
 {
-  "name": "html-snippets",
+  "name": "phppoint-html-snippets",
   "displayName": "HTML & PHP Snippets",
   "description": "Complete HTML and PHP code snippets for faster development",
   "publisher": "phppoint",
@@ -21,7 +21,7 @@
     "url": "https://github.com/php-point/html-and-php-snippets/issues"
   },
 
-  "version": "1.0.0",
+  "version": "1.0.1",
 
   "engines": {
     "vscode": "^1.110.0"
